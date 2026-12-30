@@ -1,6 +1,35 @@
 [
     {
         "main": 1,
+        "minor": 31,
+        "revision": 0,
+        "date": "2026-12-30 20:15",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Publish the generated WASM browser edition on GitHub Pages with anonymous access and connect multiplayer to the Oxyd signaling service. Full gameplay acceptance remains partial.<context=\"release note\"/>",
+            "Use the Oxyd-owned generated full-WASM Pages exporter and anonymous cross-origin signaling. Pass local Pages-prefix/service-worker upgrade, direct multiplayer entry, CORS/WebRTC lockstep, browser smoke, package audit and isolated server-deployment tests. Live server deployment and Internet/NAT/TURN acceptance remain pending. No publication.<context=\"release note\"/>",
+            "Restrict scrolling-landscape shadow preparation to the visible viewport and its shadow border; pixel-equivalent across 1260 landscapes and 163 route frames, about 7.2 times faster in the same-run large-landscape comparison. Restore original Hooper image 81 to prevent actor rendering failure after 64 ticks. Add 19 input-only wins (224 of 1260 landscapes), replay all 350 browser routes and 24 UI cases, and pass a new 900.017-second soak including actors and flashes. Earlier one-hour results remain tied to their previous build. No publication.<context=\"release note\"/>",
+            "Integrate published muJS2XXL 0.13.0 and develop a complete generated WASM core locally; full gameplay acceptance pending.<context=\"release note\"/>",
+            "Add reproducible compiler diagnostics and differential state checks; generated own-property semantics still block complete WASM acceptance. No publication.<context=\"release note\"/>",
+            "Prepare local integration inventories, source and method-export gates, encrypted core/data loading and repeatable acceptance commands; browser integration remains pending.<context=\"release note\"/>",
+            "Integrate published muJS2XXL 0.15.0; normalize affected optional collection calls, timer iteration and dynamic length reads without changing gameplay sources; extend differential and transport checks.<context=\"release note\"/>",
+            "Connect all Oxyd variants and title previews to live native WASM references in a local encrypted browser pilot; preserve renderer caches, coffee pauses and replay input compatibility. Add desktop, touch and native adapter checks; publication and full gameplay acceptance remain pending.<context=\"release note\"/>",
+            "Upgrade the local Oxyd WASM pilot to published muJS2XXL 0.16.0 and verify corrected optional collection calls, array reversal and own length properties against the original game inputs.<context=\"release note\"/>",
+            "Integrate the existing WebRTC multiplayer interface and local anonymous signaling into the encrypted WASM pilot, preserving shared random seeds; fix native record transport and array lookup overhead; verify all landscape renders and controlled endings, respawns, replay and local multiplayer. Full manual and Internet multiplayer acceptance remain pending.<context=\"release note\"/>",
+            "Extend local WASM solution-path acceptance with deterministic input-only routes, read-only replay of archived solutions and a sustained browser rendering/simulation test; verify 106 distinct winning landscapes and a 15-minute browser run; retain explicit coverage gaps without publication.<context=\"release note\"/>",
+            "Extend input-only solution acceptance to 205 of 1260 landscapes (+99), with independent JS/WASM and encrypted-browser replays; 1055 routes remain open. Pass a real 3600.023-second local browser soak with 106393 rendered steps, 81 sessions and no runtime errors; observe WASM and JavaScript heap usage. Record large-landscape rendering performance as an open acceptance issue. No publication.<context=\"release note\"/>",
+            "Keep historical replay regression checks bound to complete reviewed state traces after a browser renderer version update; no gameplay or baseline changes.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
         "minor": 30,
         "revision": 8,
         "date": "2026-12-30 12:50",

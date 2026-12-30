@@ -1,9 +1,10 @@
-const RELEASE="1.30.8-653148a1-5979-498a-a2d2-f7a23fa6058c";
+const RELEASE="1.31.0-0779c54d-46aa-4980-bf8d-65d342d32b72";
 const status=document.querySelector('#status');
+const base=new URL('./',import.meta.url);
 try{
  if(!('serviceWorker' in navigator))throw Error('This pilot needs a browser with service workers over HTTPS or localhost.');
- const workerURL=new URL('./worker.mjs?release='+encodeURIComponent(RELEASE),location.href).href;
- await navigator.serviceWorker.register(workerURL,{type:'module',scope:'./',updateViaCache:'none'});
+ const workerURL=new URL('./worker.mjs?release='+encodeURIComponent(RELEASE),base).href;
+ await navigator.serviceWorker.register(workerURL,{type:'module',scope:base.href,updateViaCache:'none'});
  await navigator.serviceWorker.ready;
  if(navigator.serviceWorker.controller?.scriptURL!==workerURL)await new Promise((resolve,reject)=>{
   const check=()=>{if(navigator.serviceWorker.controller?.scriptURL===workerURL){clearTimeout(timer);navigator.serviceWorker.removeEventListener('controllerchange',check);resolve();}};
@@ -12,5 +13,5 @@ try{
  });
  // Open the existing game UI at the top level, preserving its viewport,
  // language selector, localized legal links and fullscreen/input behavior.
- location.replace(new URL('game/'+RELEASE+'/index.html'+location.search+location.hash,location.href).href);
+ location.replace(new URL('game/'+RELEASE+'/'+(/\/2p(?:\/|\/index\.html)?$/.test(location.pathname)?'2p':'index.html')+location.search+location.hash,base).href);
 }catch(error){status.textContent=error.message;}

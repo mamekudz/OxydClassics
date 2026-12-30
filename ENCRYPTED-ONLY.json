@@ -1,9 +1,13 @@
 {
   "schema": 1,
   "project": "OxydClassics",
-  "version": "1.30.8",
-  "release": "1.30.8-653148a1-5979-498a-a2d2-f7a23fa6058c",
+  "version": "1.31.0",
+  "release": "1.31.0-0779c54d-46aa-4980-bf8d-65d342d32b72",
+  "simulation": "generated-wasm",
   "fullWasmCore": false,
+  "acceptance": "partial",
+  "coreSha256": "f69a1d882dbe08ee4abf78265fa0e07ebaef1432ccd584be65eac36559ec9eba",
+  "signalURL": "https://oxyd.microgulp.dev/oxyd-signal",
   "plainJavaScript": [
     "boot.mjs",
     "worker.mjs",

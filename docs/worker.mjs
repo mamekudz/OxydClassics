@@ -1,5 +1,5 @@
-const EXPECTED_RELEASE="1.30.8-653148a1-5979-498a-a2d2-f7a23fa6058c";
-import {LoadBytes,ImportKey} from './vendor/browser.mjs?release=1.30.8-653148a1-5979-498a-a2d2-f7a23fa6058c';
+const EXPECTED_RELEASE="1.31.0-0779c54d-46aa-4980-bf8d-65d342d32b72";
+import {LoadBytes,ImportKey} from './vendor/browser.mjs?release=1.31.0-0779c54d-46aa-4980-bf8d-65d342d32b72';
 const base=new URL('./',import.meta.url),game=new URL('game/'+EXPECTED_RELEASE+'/',base),pending=new Map();let release;
 async function Manifest(){if(!release)release=(async()=>{const r=await fetch(new URL('manifest.json?release='+encodeURIComponent(EXPECTED_RELEASE),base),{cache:'no-store'});if(!r.ok)throw Error('Manifest unavailable');const m=await r.json();if(m.release!==EXPECTED_RELEASE||m.schema!==1||m.access!=='public-anonymous')throw Error('Invalid public manifest');const key=await ImportKey(Uint8Array.from(atob(m.key),c=>c.charCodeAt(0)));return {m,key};})().catch(error=>{release=null;throw error;});return release;}
 self.addEventListener('install',()=>self.skipWaiting());
@@ -23,4 +23,4 @@ async function Serve(request){
  const range=request.headers.get('range');if(range){const match=/^bytes=(\d+)-(\d*)$/.exec(range);if(!match)return new Response(null,{status:416});const start=Number(match[1]),end=match[2]?Math.min(Number(match[2]),bytes.length-1):bytes.length-1;if(start>end)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+bytes.length}});headers['Content-Range']=`bytes ${start}-${end}/${bytes.length}`;return new Response(request.method==='HEAD'?null:bytes.slice(start,end+1),{status:206,headers});}
  return new Response(request.method==='HEAD'?null:bytes.slice(),{headers});
 }
-self.addEventListener('fetch',event=>{const url=new URL(event.request.url);if(url.origin===game.origin&&url.pathname.startsWith(game.pathname))event.respondWith(Serve(event.request).catch(()=>new Response('Unable to authenticate this game package. Reload the pilot.',{status:502})));});
+self.addEventListener('fetch',event=>{const url=new URL(event.request.url);if(url.origin===game.origin&&url.pathname.startsWith(game.pathname))event.respondWith(Serve(event.request).catch(()=>new Response('Unable to authenticate this game package. Reload the pilot.',{status:502,headers:{'X-Mu-Authentication-Failed':'1'}})));});
