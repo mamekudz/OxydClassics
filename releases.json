@@ -1,0 +1,2223 @@
+[
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 8,
+        "date": "2026-12-30 12:50",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Publish only encrypted game packages and remove the separate plain browser distribution.<context=\"release note\"/>",
+            "Keep the existing partial WASM simulation; full core conversion awaits additional converter support.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 7,
+        "date": "2026-12-30 12:35",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Correct the encrypted browser launch layout and localized license access.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 6,
+        "date": "2026-12-30 01:27",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Bind browser module URLs to the published build and wait for its active service worker to prevent mixed cached releases.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 5,
+        "date": "2026-12-30 01:22",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Handle CDN gzip Content-Length without rejecting valid encrypted WASM pilot files; keep decoded stream size limits enforced.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 4,
+        "date": "2026-12-23 13:24",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Title music stops when changing game, platform, tab or page, and the last game and system are restored on restart. Oxyd 1 Original stays on Atari ST mono.<context=\"release note\"/>",
+            "Clarify free personal noncommercial play and prior written permission for commercial use in license 1.1 and current manual notices; preserve public GitHub Pages access.<context=\"release note\"/>",
+            "Add an encrypted WebAssembly pilot and integer device-pixel display scaling while preserving the original game-specific controls.<context=\"release note\"/>",
+            "Publish an additional encrypted WASM pilot with anonymous GitHub Pages access, an explicit scope description and preserved full browser edition.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 3,
+        "date": "2026-12-20 15:36",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd 1, Oxyd 2 and Magnum keep the invisible first crack hidden on the landscape overview.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 2,
+        "date": "2026-12-20 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd and extra keep the invisible first crack hidden on the landscape overview.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 1,
+        "date": "2026-12-19 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Commit and push stops with a clear notice when the GitHub plan cannot publish Pages.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 30,
+        "revision": 0,
+        "date": "2026-12-19 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The hosted game is available only through the private play address.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 29,
+        "revision": 2,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Show the registered trademark mark with Oxyd on the play page title.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 29,
+        "revision": 1,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Inventory rotate stops a scrolling note, matching the original RightButtonReaction.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 29,
+        "revision": 0,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Optional Renew sound edition beside Original for action effects; default remains Original.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 28,
+        "revision": 1,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Browser full screen (F11) now shows only the selected system's display, without web controls.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 28,
+        "revision": 0,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd: the Atari Falcon reconstruction now plays Jürgen Piscol's Oxyd 2 title music in the main menu.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 27,
+        "revision": 1,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Full-screen play now respects the 1:1 setting and centers the game on a black background.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 27,
+        "revision": 0,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd 2, Per.Oxyd and Oxyd extra: restart at the cost of a marble without releasing the mouse. Use F3 or, in supported browsers, Esc in the new full-screen mode.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 26,
+        "revision": 1,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd: switch languages without reloading the menu. Each language has its own flag. Browser mouse release no longer cancels an Esc restart.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 26,
+        "revision": 0,
+        "date": "2026-12-18 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "All games: middle click releases the mouse. The board shows the restart and exit keys for each game.<context=\"release note\"/>",
+            "Per.Oxyd: click the flag to switch directly to the next language.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 25,
+        "revision": 1,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd games: restore the shrinking marbles and final flash when the last pair opens. Rotors ignore eliminated players.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 25,
+        "revision": 0,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Switch between single-player and two-player landscapes directly beside the landscape selector during local play.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 24,
+        "revision": 2,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restore the original stone collision check when a figure's centre enters a solid stone during a half move, preventing marbles from passing into stones and becoming trapped.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 24,
+        "revision": 1,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Single-player AI anticipates the selected input profile's response time with measured braking compensation; natural-profile runs and unchanged input limits are checked across multiple seeds.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 24,
+        "revision": 0,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Recalibrate Oxyd input profile 2 around the previous strongly limited settings as the natural default, and preserve profile 1 replay verification with a pinned compatibility runtime.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 23,
+        "revision": 1,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Keep the completed landscape visible through the original win/loss ending phase and melody before enabling continuation or transitioning to the next landscape.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 23,
+        "revision": 0,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Add game-specific natural analog steering with adjustable smoothing and bounded mouse acceleration for local AI and Challenge sessions; preserve discrete buttons and original ball physics.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 22,
+        "revision": 1,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restore original action samples per game and platform, including Esprit, material clicks, turn doors and missing-only sound replacements. Correct sample end markers, playback clocks and inventory, tunnel and game transition cues.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 22,
+        "revision": 0,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Add single-player AI attempts and an independently replay-verified Oxyd 100 bot demonstration. Correct Esprit floor motion, material collision sounds and shared projectile movement; preserve original effect levels without hardware priority ducking.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 21,
+        "revision": 2,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Fix rotor and extra-figure collisions, restore Esprit figures and numbered meditation targets, and respect jumping when collecting dynamite rolls.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 21,
+        "revision": 1,
+        "date": "2026-12-17 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Fix collisions between player and meditation balls, and height-dependent cannonball contacts.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 21,
+        "revision": 0,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Both WebRTC players can now remove code stones by typing the printed code. The hint appears above both boards.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 20,
+        "revision": 4,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The code stone hint stays above the board throughout landscapes with code stones.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 20,
+        "revision": 3,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Code stones disappear as soon as the printed code is typed. An in-game hint explains that no spell book is needed.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 20,
+        "revision": 2,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restored the Oxyd landscape caption and patterned transitions. Esprit plays the title music again when the credits repeat.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 20,
+        "revision": 1,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restored platform-specific menu fonts and corrected the timing and selection of landscape impressions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 20,
+        "revision": 0,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd 1: Restored the monochrome Atari ST menus and added landscape impressions during the ST title music.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 12,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Collection: Corrected title music and credit sounds for Oxyd 1 and Oxyd 2. Esprit now opens its menu while the music continues.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 11,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd 1: Title music starts in the ST menu, skips the Falcon and continues past the credits on DOS and Mac.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 10,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Collection: The version appears immediately in the offline and web editions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 9,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd 2, Per.Oxyd and extra: Respawn positions now vary by up to two pixels per axis. The ball highlight follows its position.<context=\"release note\"/>",
+            "Collection: The title now shows the current version.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 8,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Collection: Thin grey scrollbars. In two-ball games the lost ball restarts at its flag or start while the partner stays in play, unless the landscape resets. Browser co-op uses reserves.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 7,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "After a stone moves, both balls check for space at the edges of their respawn positions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 6,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Bundle the installed AIGCF runtime and its dependencies in server releases; verify isolated startup and incremental archives without sibling project folders.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 5,
+        "date": "2026-12-16 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shattering balls take sound priority, including in browser co-op. Black floors no longer show an editor label.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 4,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The camera follows the landscape settings and switches to the selected ball in local two-player games.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 3,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Steering is disabled while balls grow or shatter. The experimental AI clears the first pipes in Per.Oxyd LINK 4.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 2,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd LINK 2: The AI shifts the pipe grid and waits for matching stones across the divider.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 1,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Rolling balls pass beneath stone masks. Esprit tunnels work in both arrow sets. Per.Oxyd advances after a cooperative win.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 19,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Balls roll beneath matching black and white stones. Touch controls support dragging, double taps and second-finger taps.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 18,
+        "revision": 4,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Opening Oxyd stones now reveal their pair symbol through the shutters instead of the floor.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 18,
+        "revision": 3,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Corrected the Atari and Hercules clocks, Atari colors and the starting reserve in Esprit.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 18,
+        "revision": 2,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Status bars now use the graphics and clock digits of each edition. Local two-player games switch inventories with the active ball. Reserve balls rotate with the other items.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 18,
+        "revision": 1,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd restores the color status bar, landscape introduction and optional code entry. Stone shadows follow the historical masks. Graphics use lossless WebP and sound effects share a PCM atlas.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 18,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research can manufacture hammers from coins using a timed laser, keep both figures clear of the beam, wait for shutdown, and open actor-specific hammer barriers with immediate retreat. Proven inactive coin timers no longer permanently block the following puzzle-access plan.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 17,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research can combine ordinary wooden-block translations and connected puzzle-group moves in bounded plans. A separate controller handles reachable closed puzzle groups in the original driver and waits for the full removal cascade. These options remain experimental and do not yet add historical pair or win progress.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 16,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research can plan bounded sequences of connected puzzle-group moves, cross neutral intermediate steps, and avoid locally attractive pushes that close useful access. Historical comparisons verify unchanged wins and distinguish exploration gains from completed pairs.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 15,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research can move connected puzzle-stone groups, verify all overlapping source and destination cells, and reject hazardous destinations or moves that trap either figure. Historical comparisons distinguish additional accessible space from actual pair and win progress.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 14,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research combines straight-corridor routing with cooperative preparation of the next distributor action. The waiting figure stops before switch contact, respects reserved routes and brakes when reservations change; paired historical comparisons preserve archived controls.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 13,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research revisits switches that address pairs through coloured signal distributors. Planning respects figure identity, ordered remote hits, visible colour knowledge, contact release and bounded exploration; historical comparisons include additional complete pair solutions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 12,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research executes mirror sequences with aligned approaches, controlled impacts, verified displacement and contact release. Progress-aware time limits preserve successful intermediate steps while bounding retries; historical comparisons include complete optical pair solutions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 11,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research plans bounded mirror rotations and pushes with lasers off, clears the partner before activation, and uses revealed colours for optical pair matching. Passage planning now checks approach direction, reversed one-way passages and figure identity.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 10,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research can shut down directly controlled lasers when puzzle and pair routes are blocked, move the partner away from a pending beam, and avoid reactivating retired switches. Comparison reports count distinct activated switches separately from repeated signal effects.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 9,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Shared AI research can temporarily cross inactive laser paths, checks signal-triggered exposure of both actors, and falls back to conservative routing for timed signals. Historical comparison replays verify restored switch progress without observed burn losses in the tested cases.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 8,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd adds a selectable Atari Falcon reconstruction with 640 × 400 pixels and 16 colors. The active network key opens or reuses the browser connection window; local two-player play remains separate.<context=\"release note\"/>",
+            "Oxyd 1 and Oxyd 2 also open the browser connection from their two-player menu. Per.Oxyd F3 is labeled as solo play of two-player landscapes and keeps manual switching between both balls.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 7,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Local research navigation forecasts possible laser paths without modifying the simulation, brakes before hazards and coordinates pair selection after puzzle tasks. Historical comparisons document survival gains and remaining progress limits.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 6,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Local cooperative research agents reserve complete key-and-lock jobs, transfer blocked assignments and respect each ball colour. Paired replay studies isolate coordination from learned hints.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 5,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Cooperative sensor support can finish after a task milestone when an independent return route is available. Local paired studies verify historical team recordings and report measured limits.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 4,
+        "revision": 1,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Laser beams now open Oxyd stones in the second-generation engine as in the original game. The landscape check also accounts for remote opening by laser light.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 4,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Cooperative partners keep linked sensors pressed during a partner excursion. Timed practice bots can spend one coffee cup per stalled objective with automatic resumption.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 3,
+        "revision": 1,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd stones now react to nonzero signals as in the original game, retaining the normal pairing delay. This restores remote opening through the four-way switches in Oxyd landscape 26.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 3,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The cooperative AI follows successive key and lock objectives and takes over stalled partner tasks while respecting ongoing progress.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 59,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The landscape check models impulse chains pushing first-generation Shogun stones onto target plates. Regression tests verify the remote door opening in Oxyd multiplayer landscape 79.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 58,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The landscape check models two-unit coins becoming hammers in laser beams, including reflected beams. Regression tests preserve the generation-specific sword behavior.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 57,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The landscape check follows laser beams through removed code stones and reachable mirror orientations. Runtime tests collect both keys in landscape 67, including Easy.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 56,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The landscape check includes autonomous oscillators and documents the original return behavior of transports without destinations.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 55,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The landscape check models hammer and sword transformations at reachable lasers, resolving the inventory warnings in Oxyd landscape 100.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 54,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The engine ignores out-of-bounds signals. The landscape check accounts for hidden keys, invisibility, magic wands and explosions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 53,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "The deployment checks disk space regularly and can remove older releases before uploading an update when space is low.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 52,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oxyd 82 and 88 and Magnum 56 now finish after four pairs. Meditation uses the specified number of balls. The reconstruction report checks routes, signals and required items.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 51,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Code stones clear the way after 48 ticks. Raised springs reset after 30 ticks. New checks cover state changes, chain reactions and differences between game modes.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 50,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Pneumatic tubes deliver items. Hooper balls clear matching stones. Two-player impulse stones, time gates and flying reserve balls now react in play. New tests check switches, doors and puzzle chains.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 49,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Leaving a change tile reverses the slope or swaps ball control. Cross sensors now support timed signals. Gravel, foam and rough floors use the friction settings of each game. Active stones and burning fuses now start when the landscape loads, clearing a blocked exit in Oxyd 23.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 48,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Grooves guide the ball according to their shape and depth. Steering tiles use variant-specific friction and resist cracks. Water and mud now follow the original sinking and shield timing.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 47,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Question mark stones now transform according to the game variant. A newly generated code stone replaces its previous copy, and code entry follows the stone when it moves.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 46,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Returned tools enter the sack if it is next in the inventory and has space. The Nexter can turn and push a stone in one hit. Moving an elastic anchor with the magic pen now depends on impact direction and energy.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 45,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Each ball can operate switches independently and retrieve keys or disks inserted by the other player. Meditation balls no longer operate colour switches, locks, disk drives or coin timers.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 44,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Oscillators and coin timers now use staggered updates. Swapping an oscillator preserves its phase and connections. Both players can insert coins on the same tick.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 43,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Signals reverse one-way tunnels. Swapping preserves their direction. Rotating doors, glass and tunnel access now follow the original collision rules more closely.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 42,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Puzzle and Shogun stones respond to impact direction and energy. Shogun targets send signals in the original order, and swapping preserves the entire stack.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 41,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Water now stops unshielded marbles in Oxyd 2, Per.Oxyd and extra. Sinking, shield protection, ice slopes and falls after floor collapse follow the game variant.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 40,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Black bombs unfold fixed boxes in Oxyd and Magnum. In Oxyd 2, Per.Oxyd and extra, dynamite cracks ice. Chain reactions follow the original field order.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 39,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Floor magnets respect polarity and figure type. Both ends of a rubber band use the same distance, and rotors respond to tension.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 38,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Killer disks now use player positions and ball states to choose targets and maze turns. Rotors keep tracking visible balls during transport.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 37,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Transporters check speed and occupied exits more precisely. Blocked exits flash, and transport holes play both clicks.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 36,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Switches now respond to feedback without sending it around the loop again. Sensors only stay pressed by balls that triggered them.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 35,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Lasers now fire in their original order. Receivers and moving mirrors can redirect later beams within the same tick.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 34,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Connected puzzle pieces now trigger floor objects in movement order, including sensors and coins beneath the group.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 33,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "A shared sack now receives items from stones and locks. Unpacking activates item effects. Oxyd 2, Per.Oxyd and extra check blocked flag positions when a ball returns.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 32,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Planting a seed starts growth immediately. Growing stones have their own animation without a shadow. Per.Oxyd scrolling text and notes follow the selected language even when the browser restores the selector.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 31,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Locks and disk stations now use the item assigned by the landscape, including references to the floor layer. Unassigned switches work without an item. Four-way switches no longer play an extra click.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 30,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Rolling stones trigger closing after crossing an open gate. Reopening cancels closing immediately. Colour doors and elastic bands now respond to signals.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 29,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Floor crosses invert incoming signals. The Furzer resets open Oxyd stones after its five-frame animation and plays its original sound.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 28,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Bumpers now switch outputs in Oxyd and Magnum and reverse adjacent rolling stones in Oxyd 2, Per.Oxyd and extra. Invisible bumpers use their own animation.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 27,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Linked revolving doors now respond to sensors, impulses and other doors. Both stages of a turn interact with objects. Sliding stones and wood trigger bombs according to the game variant.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 26,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Landscape start commands now set lasers, magnets, platforms, dark areas and transporters. Oscillators drive signals in both game engines. Puzzle rows and columns are shuffled on entry.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 25,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd menu clicks flash at the wand tip and trigger after 400 ms. Macintosh menu indicators and Chinese, Korean and Russian scrolling messages have been updated.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 24,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd has new Chinese, Korean and Cyrillic lettering for scrolling text and landscape impressions. In-game notes are available in Chinese, Korean and Russian.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 23,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Per.Oxyd restores the wall and menu dissolve, pen inertia and difficulty rules. Switches now relay signals to doors and lasers.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 22,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Bridge collisions follow the selected platform. Brick and textured stone variants now appear in game rooms and landscape impressions.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 21,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Landscape impressions and game rooms now vary floor patterns using the original tile ranges.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 20,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Per.Oxyd now resolves editor markers before drawing, restores ten-stage landscape transitions and slows down scrolling text.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 19,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd Magnum!",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restored sliding wooden blocks on ice and corrected stone and figure shadows in the Per.Oxyd landscape showcase.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 18,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd Magnum!",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Fixed hidden passages and 66 transporter exits in Oxyd 2 and Per.Oxyd. Restored laser damage to walls, chain explosions and light-driven stone movement.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 17,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd Magnum!",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored the second ball in 21 Magnum landscapes and the inventory switch for local two-ball play.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 16,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restored crack propagation, collapsing floors, wooden bridges and the original falling and sinking stone animations.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 15,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restored stopper interactions with cracked floors, occupied tiles and the 40 ticks after pickup.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 14,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd Magnum!",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Restored directional pullers with their original animation, sounds and delayed stone movement.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 13,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored the 800-tick rotor transformation, four-hit knight encounters and original messages for knights, coffee breaks and spoons.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 12,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored sunglasses, brush and magic pen effects, six pen clues, elastic targets and death stone animations.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 11,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored barrel contents, coffee breaks, flag pickups, magic rings, bananas and spoons. Linked games now use the same figure animations as local play.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 10,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Added landings on moving figures, glider steering, shared elastic forces and jumping off with a bell.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 9,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored spring pads, both jump bells, jumps at open transport exits and linked turning beams.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 8,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored timed transport, blocked exit retries, animated holes and reversible platform timing.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 7,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored impulse chains, switchable magnets and elastic band release on shattering and teleportation.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 6,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored timed light receivers, moving mirror turns, laser obstruction and item transformations.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 5,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored pressure sensors, stone interactions, door reversals and sensor sounds.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 4,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Restored bomb dispensers, timed chain reactions, white bomb floor damage and collapsing cracks.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 3,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Added box opening and pushing, delayed theft, rolling dynamite, sack storage and stopper timing. Restored 13 inventory slots per player.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 2,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Added rolling stones, direction changers, exchange stones, laser-driven stones and timed coin machines. Expanded object tests and catalogue.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 1,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Reconstructed puzzle rows, connected groups, magic pen controls, puzzle tunnels and chain reactions. Updated the object catalogue.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 2,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Esprit",
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Open manual pages and a searchable object catalogue from the current landscape. Added 192 revolving door tests.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 1,
+        "revision": 2,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Esprit",
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Keep the two-player connection visible across games, switch between Oxyd 1, Oxyd 2 and Per.Oxyd without reconnecting, restore title demo shadows and remove the title file button.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 1,
+        "revision": 1,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Esprit",
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Updated the German label to \"Landschaftsvorschau\" and the English label to \"Highscore List\".<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 1,
+        "revision": 0,
+        "date": "2026-12-15 00:00",
+        "variants": [
+            "Esprit",
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Added killer disks, glider waypoints and mixed groups of player and meditation balls.<context=\"release note\"/>",
+            "Connected elastic bands to the original figure slots, including moving endpoints in Oxyd 2 and Per.Oxyd.<context=\"release note\"/>",
+            "Added object behavior tests covering pursuit, contact, band movement and mixed player starts.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 0,
+        "revision": 0,
+        "date": "2026-12-13 00:00",
+        "variants": [
+            "Esprit",
+            "Oxyd 1",
+            "Oxyd Magnum!",
+            "Oxyd extra",
+            "Oxyd 2",
+            "Per.Oxyd"
+        ],
+        "info": [
+            "Established a shared release history for Esprit and the Oxyd games.<context=\"release note\"/>",
+            "Added source checks and a local inventory preview for the monochrome Atari ST edition of Oxyd 1.<context=\"release note\"/>",
+            "Added an Oxyd 1 level comparison and a test for entering individual stone codes without the book.<context=\"release note\"/>",
+            "Made the first single-player level of Oxyd 1 playable with the original ball, rotor and sound samples.<context=\"release note\"/>",
+            "Restored stone shadows, integer pixel scaling and the inventory strip with three spare marbles in Oxyd 1.<context=\"release note\"/>",
+            "Added playable previews of the Oxyd 1 and Oxyd 2 title music rendered from the archived scores and samples.<context=\"release note\"/>",
+            "Added a playable second Oxyd 1 landscape with switches, a laser and a collectible letter.<context=\"release note\"/>",
+            "Added level data previews for Esprit, Oxyd 2, Per.Oxyd, Oxyd Magnum! and both Oxyd extra data sets, plus the Magnum title picture and an Esprit title audio preview.<context=\"release note\"/>",
+            "Added title screens and intro playback, with time trial and sound controls in the Oxyd 1 menu.<context=\"release note\"/>",
+            "Corrected Esprit playback speed and Oxyd 1 and 2 note handling. Separated graphical landscape previews from numeric layer inspection.<context=\"release note\"/>",
+            "Added Per.Oxyd color title and menu artwork and static landscape previews using matching PC and Mac sprite sheets.<context=\"release note\"/>",
+            "Added platform selection and game starts for all six titles, single-room gameplay, local two-player controls and individual on-stone code entry for Oxyd 1, Oxyd 2 and Per.Oxyd. Remaining landscape rules are in progress.<context=\"release note\"/>",
+            "Added Amiga graphics profiles for Oxyd 1 and Oxyd Magnum! with 32-color title screens, menus, sprites and masks from the development archive.<context=\"release note\"/>",
+            "Restored the Amiga bitmap font, original menu text and layout for Oxyd 1 and Magnum, plus Amiga credits for Oxyd 1.<context=\"release note\"/>",
+            "Added stereo playback of the original Amiga Oxyd 1 song data after the main menu wait. Magnum follows its own menu sequence.<context=\"release note\"/>",
+            "Added the opt-in Oxyd AI Challenge with local permissions, replay verification and practice reports.<context=\"release note\"/>"
+        ]
+    }
+]

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "project": "OxydClassics",
+  "version": "1.30.8",
+  "release": "1.30.8-653148a1-5979-498a-a2d2-f7a23fa6058c",
+  "fullWasmCore": false,
+  "plainJavaScript": [
+    "boot.mjs",
+    "worker.mjs",
+    "vendor/browser.mjs",
+    "vendor/index.mjs"
+  ]
+}
