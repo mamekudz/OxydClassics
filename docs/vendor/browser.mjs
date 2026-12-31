@@ -1,5 +1,5 @@
-import { ByteView, ByteLimit, PackageError, PACKAGE_MIME_TYPE, IsEncryptedPackage, InspectPackage, DecryptBytes } from "./index.mjs?release=1.31.2-c6d083dd-8cdb-4ceb-81c6-841d1c4af877";
-export { PACKAGE_MIME_TYPE, IsEncryptedPackage, InspectPackage, DecryptBytes, ImportKey } from "./index.mjs?release=1.31.2-c6d083dd-8cdb-4ceb-81c6-841d1c4af877";
+import { ByteView, ByteLimit, PackageError, PACKAGE_MIME_TYPE, IsEncryptedPackage, InspectPackage, DecryptBytes } from "./index.mjs?release=1.31.3-e426084d-40a0-4a2f-9819-c8abfa4c6537";
+export { PACKAGE_MIME_TYPE, IsEncryptedPackage, InspectPackage, DecryptBytes, ImportKey } from "./index.mjs?release=1.31.3-e426084d-40a0-4a2f-9819-c8abfa4c6537";
 
 /** Accept a URL, Response, Blob/File or bytes. Plaintext is opt-in. No persistence. */
 export async function LoadBytes(_source, { policy = "encrypted", key, resolveKey, expected,

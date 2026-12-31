@@ -1,17 +1,9 @@
-const EXPECTED_RELEASE="1.31.2-c6d083dd-8cdb-4ceb-81c6-841d1c4af877";
-import {LoadBytes,ImportKey} from './vendor/browser.mjs?release=1.31.2-c6d083dd-8cdb-4ceb-81c6-841d1c4af877';
+const EXPECTED_RELEASE="1.31.3-e426084d-40a0-4a2f-9819-c8abfa4c6537";
+import {LoadBytes,ImportKey} from './vendor/browser.mjs?release=1.31.3-e426084d-40a0-4a2f-9819-c8abfa4c6537';
 const base=new URL('./',import.meta.url),game=new URL('game/'+EXPECTED_RELEASE+'/',base),pending=new Map();let release;
 async function Manifest(){if(!release)release=(async()=>{const r=await fetch(new URL('manifest.json?release='+encodeURIComponent(EXPECTED_RELEASE),base),{cache:'no-store'});if(!r.ok)throw Error('Manifest unavailable');const m=await r.json();if(m.release!==EXPECTED_RELEASE||m.schema!==1||m.access!=='public-anonymous')throw Error('Invalid public manifest');const key=await ImportKey(Uint8Array.from(atob(m.key),c=>c.charCodeAt(0)));return {m,key};})().catch(error=>{release=null;throw error;});return release;}
 self.addEventListener('install',()=>self.skipWaiting());
-self.addEventListener('activate',event=>event.waitUntil((async()=>{
- await self.clients.claim();
- for(const client of await self.clients.matchAll({type:'window'})){
-  const url=new URL(client.url);
-  if(url.origin===base.origin&&url.pathname.startsWith(new URL('game/',base).pathname)&&!url.pathname.startsWith(game.pathname)){
-   const target=new URL(base);target.search=url.search;target.hash=url.hash;await client.navigate(target.href);
-  }
- }
-})()));
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 async function Serve(request){
  const url=new URL(request.url),name=decodeURIComponent(url.pathname.slice(game.pathname.length))||'index.html';
  const {m,key}=await Manifest(),entry=m.files[name];

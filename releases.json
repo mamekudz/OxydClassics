@@ -2,6 +2,23 @@
     {
         "main": 1,
         "minor": 31,
+        "revision": 3,
+        "date": "2026-12-31 11:43",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Complete stale game navigation recovery without blocking service-worker activation.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 31,
         "revision": 2,
         "date": "2026-12-31 11:43",
         "variants": [
