@@ -2,6 +2,24 @@
     {
         "main": 1,
         "minor": 31,
+        "revision": 1,
+        "date": "2026-12-31 11:02",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Let the normal display use the available window size with integer physical-pixel scaling, so switching to 1:1 has a visible effect when more than native size fits. Preserve exact physical pixels on title, game and preview.<context=\"release note\"/>",
+            "Label the Per.Oxyd Falcon music credit as requested: Musik: Jürgen Piscol. Preserve the existing music unchanged.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 31,
         "revision": 0,
         "date": "2026-12-30 20:15",
         "variants": [
