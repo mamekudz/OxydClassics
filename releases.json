@@ -2,6 +2,23 @@
     {
         "main": 1,
         "minor": 31,
+        "revision": 2,
+        "date": "2026-12-31 11:43",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Recover outdated virtual game addresses after publication through the stable entry point; add a GitHub Pages fallback and preserve navigation query parameters.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 31,
         "revision": 1,
         "date": "2026-12-31 11:02",
         "variants": [

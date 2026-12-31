@@ -1,4 +1,4 @@
-const RELEASE="1.31.1-8d7811be-84c9-4e3c-9761-6bc15cb2a2ab";
+const RELEASE="1.31.2-c6d083dd-8cdb-4ceb-81c6-841d1c4af877";
 const status=document.querySelector('#status');
 const base=new URL('./',import.meta.url);
 try{
