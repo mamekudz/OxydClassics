@@ -1,6 +1,16 @@
 [
     {
         "main": 1,
+        "minor": 32,
+        "revision": 0,
+        "date": "2027-01-01 11:14",
+        "variants": ["Oxyd", "Oxyd 2", "Per.Oxyd", "Esprit", "Oxyd magnum!", "Oxyd extra"],
+        "info": [
+            "Touch near a visible controllable marble to select it in local two-marble play, then drag to steer. Preserve touchpad control away from marbles and existing tap gestures.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
         "minor": 31,
         "revision": 3,
         "date": "2026-12-31 11:43",
