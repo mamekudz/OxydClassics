@@ -2,9 +2,34 @@
     {
         "main": 1,
         "minor": 32,
+        "revision": 2,
+        "date": "2027-01-02 16:03",
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
+        "info": [
+            "Group the global NASBU task under Maintenance in the project dashboard.<context=\"release info\"/>",
+            "Fix 1:1 sizing independently of fitted display size and align normal game pages at the top. Add an explicit automatic browser-language choice while preserving manual language preferences.<context=\"release note\"/>"
+        ]
+    },
+    {
+        "main": 1,
+        "minor": 32,
         "revision": 1,
         "date": "2027-01-01 13:04",
-        "variants": ["Oxyd", "Oxyd 2", "Per.Oxyd", "Esprit", "Oxyd magnum!", "Oxyd extra"],
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
         "info": [
             "Fit the mobile playfield to portrait and landscape screens without clipping, keep pause and marble switching within reach, and provide large labeled touch menu buttons while preserving explicit 1:1 display.<context=\"release note\"/>"
         ]
@@ -14,7 +39,14 @@
         "minor": 32,
         "revision": 0,
         "date": "2027-01-01 11:14",
-        "variants": ["Oxyd", "Oxyd 2", "Per.Oxyd", "Esprit", "Oxyd magnum!", "Oxyd extra"],
+        "variants": [
+            "Oxyd",
+            "Oxyd 2",
+            "Per.Oxyd",
+            "Esprit",
+            "Oxyd magnum!",
+            "Oxyd extra"
+        ],
         "info": [
             "Touch near a visible controllable marble to select it in local two-marble play, then drag to steer. Preserve touchpad control away from marbles and existing tap gestures.<context=\"release note\"/>"
         ]

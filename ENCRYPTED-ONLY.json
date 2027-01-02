@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "OxydClassics",
-  "version": "1.32.1",
-  "release": "1.32.1-f0f06203-752c-4e0e-97b2-d9571036a835",
+  "version": "1.32.2",
+  "release": "1.32.2-523d9d17-471a-44fa-b6be-e1b78d04fc1a",
   "simulation": "generated-wasm",
   "fullWasmCore": false,
   "acceptance": "partial",
